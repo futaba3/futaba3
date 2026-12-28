@@ -50,3 +50,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### OSS Contributions
+- [Tkko/Flutter_Pinput](https://github.com/Tkko/Flutter_Pinput): Proposed and implemented iOS single-tap context menu support ([#235](https://github.com/Tkko/Flutter_Pinput/issues/235), [#236](https://github.com/Tkko/Flutter_Pinput/pull/236)); the behavior was adopted as the default in 8.0.0.
